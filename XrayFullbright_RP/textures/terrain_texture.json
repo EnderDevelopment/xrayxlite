@@ -1,0 +1,134 @@
+{
+  "resource_pack_name": "outline_xray_fullbright",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "xray_invisible": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "stone": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "granite": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "diorite": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "andesite": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "deepslate": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "tuff": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "dirt": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "coarse_dirt": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "podzol_top": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "grass_side": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "grass_side_carried": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "sand": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "red_sand": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "gravel": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "netherrack": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "end_stone": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "blackstone": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "dripstone_block": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "calcite": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "smooth_basalt": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "moss_block_top": {
+      "textures": "textures/blocks/xray_invisible"
+    },
+    "coal_ore": {
+      "textures": "textures/blocks/glow_dark_gray"
+    },
+    "deepslate_coal_ore": {
+      "textures": "textures/blocks/glow_dark_gray"
+    },
+    "iron_ore": {
+      "textures": "textures/blocks/glow_beige"
+    },
+    "deepslate_iron_ore": {
+      "textures": "textures/blocks/glow_beige"
+    },
+    "copper_ore": {
+      "textures": "textures/blocks/glow_orange"
+    },
+    "deepslate_copper_ore": {
+      "textures": "textures/blocks/glow_orange"
+    },
+    "gold_ore": {
+      "textures": "textures/blocks/glow_yellow"
+    },
+    "deepslate_gold_ore": {
+      "textures": "textures/blocks/glow_yellow"
+    },
+    "nether_gold_ore": {
+      "textures": "textures/blocks/glow_yellow"
+    },
+    "redstone_ore": {
+      "textures": "textures/blocks/glow_red"
+    },
+    "deepslate_redstone_ore": {
+      "textures": "textures/blocks/glow_red"
+    },
+    "lapis_ore": {
+      "textures": "textures/blocks/glow_blue"
+    },
+    "deepslate_lapis_ore": {
+      "textures": "textures/blocks/glow_blue"
+    },
+    "diamond_ore": {
+      "textures": "textures/blocks/glow_cyan"
+    },
+    "deepslate_diamond_ore": {
+      "textures": "textures/blocks/glow_cyan"
+    },
+    "emerald_ore": {
+      "textures": "textures/blocks/glow_green"
+    },
+    "deepslate_emerald_ore": {
+      "textures": "textures/blocks/glow_green"
+    },
+    "nether_quartz_ore": {
+      "textures": "textures/blocks/glow_white"
+    },
+    "ancient_debris_side": {
+      "textures": "textures/blocks/glow_brown"
+    },
+    "ancient_debris_top": {
+      "textures": "textures/blocks/glow_brown"
+    }
+  }
+}

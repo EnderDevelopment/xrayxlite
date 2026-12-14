@@ -1,0 +1,13 @@
+{
+  "format_version": [1, 1, 0],
+  "chunk_dynamic_shading:chunk_dynamic_shading": {
+    "directional_lights": {
+      "emissive_light": {
+        "ambient_light": [0.0, 0.0]
+      },
+      "directional_light": {
+        "directional_ambient": [0.0, 0.0]
+      }
+    }
+  }
+}

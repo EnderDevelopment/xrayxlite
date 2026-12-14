@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Outline X-Ray Fullbright",
+    "description": "Resource pack with fullbright shader lighting and see-through ground blocks so ores show through the world.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {"type": "resources", "uuid": "uuid-placeholder", "version": [1, 0, 0]}
+  ]
+}

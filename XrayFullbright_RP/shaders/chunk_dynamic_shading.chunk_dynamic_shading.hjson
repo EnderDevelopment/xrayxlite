@@ -1,0 +1,10 @@
+{
+  "directional_lights": {
+    "emissive_light": {
+      "ambient_light": [0.0, 0.0]
+    },
+    "directional_light": {
+      "directional_ambient": [0.0, 0.0]
+    }
+  }
+}
